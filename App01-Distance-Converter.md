@@ -40,7 +40,8 @@ Only one of the the following features is required to achieve an outstanding app
 
 ![Activity Diagram](https://github.com/Maryammm24/CO453-apps/blob/master/ConsoleAppProject/Activity%20diagram.png)
 ### Class Diagram
-*The student should add a Class diagram of their completed App01 here*
+
+![Class Diagram](https://github.com/Maryammm24/CO453-apps/blob/master/ConsoleAppProject/class%20diagram.PNG)
 
 ## Required Screen Shots
 ### Screen Shot 1 
