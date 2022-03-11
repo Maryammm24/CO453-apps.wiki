@@ -47,7 +47,7 @@ Only one of the the following features is required to achieve an outstanding app
 ### Screen Shot 1 
 One Sample Conversion with valid data
 
-![Screen Shot](https://github.com/Maryammm24/CO453-apps/blob/master/ConsoleAppProject/number%201.png)
+![Screen Shot](https://github.com/Maryammm24/CO453-apps/blob/master/ConsoleAppProject/Screenshot1.PNG)
 ### Screen Shot 2 
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
