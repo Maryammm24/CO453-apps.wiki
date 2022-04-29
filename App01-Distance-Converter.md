@@ -83,9 +83,9 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat| Error Message | |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat | Error Message | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | Error Message | |
+| 01 | Invalid distance | miles = 1.0m | Error Message & repeat| Error Message |System.FormatException: 'Input string was not in a correct format.' |
+| 02 | Invalid distance | miles = -50 | Error Message & repeat | Error Message |Error Message 'Invalid input' but program is still running with NoUnit as the chosen unit |
+| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | Error Message |Error Message 'Invalid input' but program is still running with NoUnit as the chosen unit |
 
 ## Evaluation
 
