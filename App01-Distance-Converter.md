@@ -83,14 +83,14 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message & repeat| Error Message | |
+| 02 | Invalid distance | miles = -50 | Error Message & repeat | Error Message | |
+| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat | Error Message | |
 
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+
+1. To allow multiple conversions.
+2. To allow the user to save the conversions for future uses.
+3. To allow a wider range of conversion units.
+4. To allow the system to have a valid input which restarts the program after an error.
+5. To have an exit button to go to the other conversions. 
