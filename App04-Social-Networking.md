@@ -32,9 +32,9 @@ The user can:-
 ### Black Box Testing
 *NONE*
 ## Evaluation (20 Marks)
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+
+1. To allow the users to create a profile.
+2. To have names in the comments and likes.
+3. To allow the users to post videos.
+4. To allow the users to delete comments.
+5. To allow the user to delete all the posts together.
