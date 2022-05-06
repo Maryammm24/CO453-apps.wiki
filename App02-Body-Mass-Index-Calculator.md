@@ -79,8 +79,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. To allow the user to add more information about themselves for a more accurate result, such as race and gender.
+2. To add a link or tips to lose or gain weight depending on the result of the calculation.
+3. To allow the user to put two decimal points to prevent long numbers.
+4. To send an error if the user has added an invalid value in the BMI.
+5. To give more information to the user after they receive their result as it could be beneficial.
