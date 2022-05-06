@@ -39,8 +39,8 @@ The first version of this application will allow a tutor to enter a single mark 
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. To add a feature which allows the user to search for one students marks.
+2. To allow the system to enrol new students onto the system.
+3. To add subjects with their marks for detailed marks.
+4. To save the students marks, to allow comparison.
+5. To add a comparison feature.
