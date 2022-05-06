@@ -78,7 +78,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 
 ## Evaluation
-//*The student should add five limitations or useful extensions that could be added to the application*
+
 1. To allow the user to add more information about themselves for a more accurate result, such as race and gender.
 2. To add a link or tips to lose or gain weight depending on the result of the calculation.
 3. To allow the user to put two decimal points to prevent long numbers.
