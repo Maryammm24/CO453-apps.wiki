@@ -72,30 +72,30 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box **OR** Unit Tests 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 152.4, weight = 45.5 | BMI = 17 |  |  |
-| 02 | Underweight max | height = 154.9, weight = 47.1 | BMI = 18 |  |  |
-| 03 | Underweight max | height = 157.4, weight = 50 | BMI = 18 |  |  |
-| 04 | Underweight max | height = 160, weight = 52.3 | BMI = 18 |  |  |
-| 05 | Underweight max | height = 162.5, weight = 54.5 | BMI = 18 |  |  |
-| 06 | Underweight max | height = 165.1, weight = 56.8 | BMI = 18 |  |  |
-| 07 | Underweight max | height = 167.6, weight = 59.1 | BMI = 18 |  |  |
-| 08 | Underweight max | height = 170.1, weight = 61.4 | BMI = 18 |  |  |
-| 09 | Underweight max | height = 172.7, weight = 63.6 | BMI = 18 |  |  |
-| 10 | Underweight max | height = 175.2, weight = 65.9 | BMI = 18 |  |  |
+| 01 | Underweight min | height = 152.4, weight = 45.5 | BMI = 19 |  |  |
+| 02 | Underweight max | height = 154.9, weight = 47.1 | BMI = 19 |  |  |
+| 03 | Underweight max | height = 157.4, weight = 50 | BMI = 20 |  |  |
+| 04 | Underweight max | height = 160, weight = 52.3 | BMI = 20 |  |  |
+| 05 | Underweight max | height = 162.5, weight = 54.5 | BMI = 20 |  |  |
+| 06 | Underweight max | height = 165.1, weight = 56.8 | BMI = 20 |  |  |
+| 07 | Underweight max | height = 167.6, weight = 59.1 | BMI = 21 |  |  |
+| 08 | Underweight max | height = 170.1, weight = 61.4 | BMI = 21 |  |  |
+| 09 | Underweight max | height = 172.7, weight = 63.6 | BMI = 21 |  |  |
+| 10 | Underweight max | height = 175.2, weight = 65.9 | BMI = 21 |  |  |
 | 11 | Underweight max | height = 177.8, weight = 68.2 | BMI = 18 |  |  |
-| 12 | Underweight max | height = 180.3, weight = 70.5 | BMI = 18 |  |  |
-| 13 | Underweight max | height = 182.8, weight = 72.7 | BMI = 18 |  |  |
-| 14 | Underweight max | height = 185.4, weight = 75 | BMI = 18 |  |  |
-| 15 | Underweight max | height = 187.9, weight = 77.3 | BMI = 18 |  |  |
-| 16 | Underweight max | height = 190.5, weight = 79.5 | BMI = 18 |  |  |
-| 17 | Underweight max | height = 193, weight = 81.8 | BMI = 18 |  |  |
-| 18 | Underweight max | height = 1.625, weight = 84.1 | BMI = 18 |  |  |
-| 19 | Underweight max | height = 1.625, weight = 86.4 | BMI = 18 |  |  |
-| 20 | Underweight max | height = 1.625, weight = 88.6 | BMI = 18 |  |  |
-| 21 | Underweight max | height = 1.625, weight = 90.9 | BMI = 18 |  |  |
-| 22 | Underweight max | height = 1.625, weight = 93.2 | BMI = 18 |  |  |
-| 23 | Underweight max | height = 1.625, weight = 95.5 | BMI = 18 |  |  |
-| 24 | Underweight max | height = 1.625, weight = 97.7 | BMI = 18 |  |  |
+| 12 | Underweight max | height = 180.3, weight = 70.5 | BMI = 21 |  |  |
+| 13 | Underweight max | height = 5'5, weight = 160 | BMI = 26 |  |  |
+| 14 | Underweight max | height = 5'6, weight = 165 | BMI = 26 |  |  |
+| 15 | Underweight max | height = 5'7, weight = 170 | BMI = 26 |  |  |
+| 16 | Underweight max | height = 5'8, weight = 175 | BMI = 26 |  |  |
+| 17 | Underweight max | height = 5'9, weight = 180 | BMI = 26 |  |  |
+| 18 | Underweight max | height = 5'10, weight = 185 | BMI = 26 |  |  |
+| 19 | Underweight max | height = 5'11, weight = 190 | BMI = 26 |  |  |
+| 20 | Underweight max | height = 6'0, weight = 195 | BMI = 26|  |  |
+| 21 | Underweight max | height = 6'1, weight = 200 | BMI = 26 |  |  |
+| 22 | Underweight max | height = 6'2, weight = 205 | BMI = 26 |  |  |
+| 23 | Underweight max | height = 6'3, weight = 210 | BMI = 26 |  |  |
+| 24 | Underweight max | height = 6'4, weight = 215 | BMI = 26 |  |  |
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
