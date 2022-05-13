@@ -72,30 +72,30 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box **OR** Unit Tests 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 03 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 04 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 05 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 06 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 07 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 08 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 09 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 10 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 11 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 12 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 13 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 14 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 15 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 16 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 17 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 18 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 19 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 20 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 21 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 22 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 23 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 24 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 01 | Underweight min | height = 152.4, weight = 45.5 | BMI = 17 |  |  |
+| 02 | Underweight max | height = 154.9, weight = 47.1 | BMI = 18 |  |  |
+| 03 | Underweight max | height = 157.4, weight = 50 | BMI = 18 |  |  |
+| 04 | Underweight max | height = 160, weight = 52.3 | BMI = 18 |  |  |
+| 05 | Underweight max | height = 162.5, weight = 54.5 | BMI = 18 |  |  |
+| 06 | Underweight max | height = 165.1, weight = 56.8 | BMI = 18 |  |  |
+| 07 | Underweight max | height = 167.6, weight = 59.1 | BMI = 18 |  |  |
+| 08 | Underweight max | height = 170.1, weight = 61.4 | BMI = 18 |  |  |
+| 09 | Underweight max | height = 172.7, weight = 63.6 | BMI = 18 |  |  |
+| 10 | Underweight max | height = 175.2, weight = 65.9 | BMI = 18 |  |  |
+| 11 | Underweight max | height = 177.8, weight = 68.2 | BMI = 18 |  |  |
+| 12 | Underweight max | height = 180.3, weight = 70.5 | BMI = 18 |  |  |
+| 13 | Underweight max | height = 182.8, weight = 72.7 | BMI = 18 |  |  |
+| 14 | Underweight max | height = 185.4, weight = 75 | BMI = 18 |  |  |
+| 15 | Underweight max | height = 187.9, weight = 77.3 | BMI = 18 |  |  |
+| 16 | Underweight max | height = 190.5, weight = 79.5 | BMI = 18 |  |  |
+| 17 | Underweight max | height = 193, weight = 81.8 | BMI = 18 |  |  |
+| 18 | Underweight max | height = 1.625, weight = 84.1 | BMI = 18 |  |  |
+| 19 | Underweight max | height = 1.625, weight = 86.4 | BMI = 18 |  |  |
+| 20 | Underweight max | height = 1.625, weight = 88.6 | BMI = 18 |  |  |
+| 21 | Underweight max | height = 1.625, weight = 90.9 | BMI = 18 |  |  |
+| 22 | Underweight max | height = 1.625, weight = 93.2 | BMI = 18 |  |  |
+| 23 | Underweight max | height = 1.625, weight = 95.5 | BMI = 18 |  |  |
+| 24 | Underweight max | height = 1.625, weight = 97.7 | BMI = 18 |  |  |
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
