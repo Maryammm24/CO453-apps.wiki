@@ -74,6 +74,28 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 |:---:|-----|------|------|------|------|
 | 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
 | 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 03 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 04 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 05 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 06 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 07 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 08 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 09 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 10 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 11 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 12 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 13 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 14 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 15 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 16 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 17 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 18 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 19 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 20 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 21 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 22 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 23 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 24 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
